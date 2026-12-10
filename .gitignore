@@ -1,0 +1,7 @@
+.venv/
+.jars/
+__pycache__/
+.idea/
+.DS_Store
+spark-warehouse/
+artifacts/

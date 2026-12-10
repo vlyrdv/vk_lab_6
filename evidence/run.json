@@ -1,0 +1,200 @@
+{
+  "bronze_rows": 229388,
+  "quality": {
+    "segment_rows": 30112,
+    "distinct_valid_ids": 30112,
+    "dated_rows": 1380,
+    "usable_salaries_rub": 465,
+    "gross_converted": 151,
+    "with_skills": 17932,
+    "bad_id": 0,
+    "bad_date": 28732,
+    "invalid_date_present": 0,
+    "bad_salary_bounds": 0,
+    "unknown_gross": 11300,
+    "foreign_salary": 101,
+    "bad_salary_range": 0,
+    "bad_skills": 0,
+    "duplicate_valid_ids": 0
+  },
+  "hw3": {
+    "vacancies": true,
+    "profiles_by_size": [
+      {
+        "size": 1,
+        "unique_match": true,
+        "assignments_match": true
+      },
+      {
+        "size": 2,
+        "unique_match": true,
+        "assignments_match": true
+      },
+      {
+        "size": 3,
+        "unique_match": true,
+        "assignments_match": true
+      }
+    ],
+    "all_saved_pair_counts_match": true,
+    "published_top10_counts_matched": 30,
+    "recomputed_top10_raw_medians_matched": 30,
+    "saved_hw3_pairs_and_triples_salary_values_matched": 40,
+    "saved_hw3_pairs_and_triples_salary_values_total": 40
+  },
+  "pyiceberg_tagged_scan_rows": 753086,
+  "version_comparison": [
+    {
+      "stack_size": 1,
+      "stacks": 5663,
+      "medians_at_30": 8,
+      "medians_at_10": 44,
+      "new_medians": 36,
+      "different_counts": 0,
+      "changed_existing_medians": 0,
+      "invalid_new_threshold": 0,
+      "invalid_old_threshold": 0
+    },
+    {
+      "stack_size": 2,
+      "stacks": 96052,
+      "medians_at_30": 5,
+      "medians_at_10": 44,
+      "new_medians": 39,
+      "different_counts": 0,
+      "changed_existing_medians": 0,
+      "invalid_new_threshold": 0,
+      "invalid_old_threshold": 0
+    },
+    {
+      "stack_size": 3,
+      "stacks": 651371,
+      "medians_at_30": 0,
+      "medians_at_10": 12,
+      "new_medians": 12,
+      "different_counts": 0,
+      "changed_existing_medians": 0,
+      "invalid_new_threshold": 0,
+      "invalid_old_threshold": 0
+    }
+  ],
+  "history": [
+    {
+      "made_current_at": "2026-12-09 22:14:36.428000",
+      "snapshot_id": 5076188193770677708,
+      "parent_id": null,
+      "is_current_ancestor": true
+    },
+    {
+      "made_current_at": "2026-12-09 22:14:37.969000",
+      "snapshot_id": 5699493300548112671,
+      "parent_id": 5076188193770677708,
+      "is_current_ancestor": true
+    }
+  ],
+  "snapshots": [
+    {
+      "committed_at": "2026-12-09 22:14:36.428000",
+      "snapshot_id": 5076188193770677708,
+      "parent_id": null,
+      "operation": "append"
+    },
+    {
+      "committed_at": "2026-12-09 22:14:37.969000",
+      "snapshot_id": 5699493300548112671,
+      "parent_id": 5076188193770677708,
+      "operation": "overwrite"
+    }
+  ],
+  "refs": [
+    {
+      "name": "hw3",
+      "type": "TAG",
+      "snapshot_id": 5076188193770677708
+    },
+    {
+      "name": "main",
+      "type": "BRANCH",
+      "snapshot_id": 5699493300548112671
+    }
+  ],
+  "silver_partitions": [
+    {
+      "partition": {
+        "published_date_month": null
+      },
+      "record_count": 28732,
+      "file_count": 1
+    },
+    {
+      "partition": {
+        "published_date_month": 647
+      },
+      "record_count": 141,
+      "file_count": 1
+    },
+    {
+      "partition": {
+        "published_date_month": 648
+      },
+      "record_count": 168,
+      "file_count": 1
+    },
+    {
+      "partition": {
+        "published_date_month": 649
+      },
+      "record_count": 230,
+      "file_count": 1
+    },
+    {
+      "partition": {
+        "published_date_month": 650
+      },
+      "record_count": 175,
+      "file_count": 1
+    },
+    {
+      "partition": {
+        "published_date_month": 651
+      },
+      "record_count": 3,
+      "file_count": 1
+    },
+    {
+      "partition": {
+        "published_date_month": 652
+      },
+      "record_count": 13,
+      "file_count": 1
+    },
+    {
+      "partition": {
+        "published_date_month": 653
+      },
+      "record_count": 2,
+      "file_count": 1
+    },
+    {
+      "partition": {
+        "published_date_month": 654
+      },
+      "record_count": 26,
+      "file_count": 1
+    },
+    {
+      "partition": {
+        "published_date_month": 655
+      },
+      "record_count": 414,
+      "file_count": 1
+    },
+    {
+      "partition": {
+        "published_date_month": 656
+      },
+      "record_count": 208,
+      "file_count": 1
+    }
+  ]
+}
